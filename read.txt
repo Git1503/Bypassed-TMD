@@ -1,0 +1,13 @@
+
+
+   Enabled Options by using 3 methods
+   
+   1. Take Photo
+   2. Pick from Gallery 
+   
+   
+   3 methods
+   
+   1. saveimage
+   2. saveimagelambda
+   3. onactivityresult 
